@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Achievers Academy | India's Most Advanced Tuition Centre</title>
+<meta name="description" content="Learn from India's best teachers. Expert coaching for JEE, NEET, Class 6-12. Small batches, proven results, personalised mentorship.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+</head>
+<body>
+
+<!-- SCROLL PROGRESS -->
+<div class="scroll-progress" id="scrollProgress"></div>
+
+<!-- CURSOR GLOW -->
+<div class="cursor-glow" id="cursorGlow"></div>
+
+<!-- PARTICLE CANVAS -->
+<canvas id="particles"></canvas>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="#home" class="nav-logo"><div class="nav-logo-icon">A</div>Achievers <span>Academy</span></a>
+    <div class="nav-links" id="navLinks">
+      <a href="#home" class="active">Home</a>
+      <a href="#courses">Courses</a>
+      <a href="#faculty">Faculty</a>
+      <a href="#results">Results</a>
+      <a href="#finder">Course Finder</a>
+      <a href="#testimonials">Reviews</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <div class="nav-cta-group">
+      <a href="#contact" class="btn btn-sm btn-primary">Free Trial</a>
+      <button class="nav-toggle" id="navToggle"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-bg">
+    <div class="hero-gradient"></div>
+    <div class="hero-gradient-shift"></div>
+  </div>
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-badge">🏆 Rated #1 Tuition Centre in Bangalore — 2026</div>
+      <h1>Learn from India's<br><span class="highlight" id="typedContainer"><span class="typed-text" id="typed"></span></span></h1>
+      <p class="hero-subtitle">Expert coaching for JEE, NEET, and Class 6-12. Small batches, personalised mentorship, and proven results that parents trust. Join 2,500+ students who transformed their academic journey.</p>
+      <div class="hero-cta-group">
+        <a href="#contact" class="btn btn-primary btn-lg">Register for Free Trial Class</a>
+        <a href="#finder" class="btn btn-outline btn-lg">Find Your Course →</a>
+      </div>
+      <div class="hero-stats">
+        <div><div class="hero-stat-number" data-counter="2500" data-suffix="+">2,500+</div><div class="hero-stat-label">Students Taught</div></div>
+        <div><div class="hero-stat-number" data-counter="150" data-suffix="+">150+</div><div class="hero-stat-label">Toppers Produced</div></div>
+        <div><div class="hero-stat-number" data-counter="25" data-suffix="+">25+</div><div class="hero-stat-label">Expert Faculty</div></div>
+        <div><div class="hero-stat-number" data-counter="94" data-suffix="%">94%</div><div class="hero-stat-label">Success Rate</div></div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-scroll">Scroll ↓</div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee">
+  <div class="marquee-track">
+    <span class="marquee-item">Class 6-8 Foundation</span><span class="marquee-item">Class 9-10 Boards</span><span class="marquee-item">Class 11-12 Science</span><span class="marquee-item">JEE Main + Advanced</span><span class="marquee-item">NEET Preparation</span><span class="marquee-item">Coding & Skills</span><span class="marquee-item">Class 6-8 Foundation</span><span class="marquee-item">Class 9-10 Boards</span><span class="marquee-item">Class 11-12 Science</span><span class="marquee-item">JEE Main + Advanced</span><span class="marquee-item">NEET Preparation</span><span class="marquee-item">Coding & Skills</span>
+  </div>
+</div>
+
+<!-- MEGA STATS (AnimationMentor style) -->
+<section class="section-sm">
+  <div class="container">
+    <div class="mega-stats fade-in">
+      <div class="mega-stat">
+        <div class="mega-stat-num" data-counter="2500" data-suffix="">0</div>
+        <div class="mega-stat-label">Students Taught</div>
+      </div>
+      <div class="mega-stat">
+        <div class="mega-stat-num" data-counter="150" data-suffix="">0</div>
+        <div class="mega-stat-label">Toppers Produced</div>
+      </div>
+      <div class="mega-stat">
+        <div class="mega-stat-num" data-counter="9" data-suffix=":1">0</div>
+        <div class="mega-stat-label">Student-Teacher Ratio</div>
+      </div>
+      <div class="mega-stat">
+        <div class="mega-stat-num" data-counter="94" data-suffix="%">0</div>
+        <div class="mega-stat-label">Success Rate</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COURSES -->
+<section class="section" id="courses">
+  <div class="container">
+    <div class="section-header fade-in">
+      <span class="badge badge-emerald">Our Programs</span>
+      <h2>Courses Designed for Success</h2>
+      <p>From foundation building to competitive exam mastery — structured programs for every stage of your academic journey.</p>
+    </div>
+    <div class="courses-grid">
+      <div class="course-card fade-in-scale" data-tilt>
+        <div class="course-card-image" style="background:linear-gradient(135deg,#10B981,#059669)"><span class="icon">📘</span><span class="course-card-badge badge-popular">Foundation</span></div>
+        <div class="course-card-body">
+          <h3>Class 6-8 Foundation</h3>
+          <p class="course-card-desc">Build strong fundamentals in Maths, Science, and English with concept-first teaching.</p>
+          <div class="course-card-meta"><span class="course-meta-item">📅 Year-long</span><span class="course-meta-item">👥 15/batch</span><span class="course-meta-item">🌐 All Boards</span></div>
+          <div class="course-card-footer"><div><span class="course-fee-label">Starting from</span><span class="course-fee">₹2,000/mo</span></div><a href="#contact" class="btn btn-sm btn-primary">Enquire</a></div>
+        </div>
+      </div>
+      <div class="course-card fade-in-scale" data-tilt>
+        <div class="course-card-image" style="background:linear-gradient(135deg,#3B82F6,#1E40AF)"><span class="icon">📐</span><span class="course-card-badge badge-popular">Boards</span></div>
+        <div class="course-card-body">
+          <h3>Class 9-10 Coaching</h3>
+          <p class="course-card-desc">CBSE/ICSE/State Board prep with regular tests, doubt sessions, and exam strategies.</p>
+          <div class="course-card-meta"><span class="course-meta-item">📅 Year-long</span><span class="course-meta-item">👥 20/batch</span><span class="course-meta-item">🌐 All Boards</span></div>
+          <div class="course-card-footer"><div><span class="course-fee-label">Starting from</span><span class="course-fee">₹3,000/mo</span></div><a href="#contact" class="btn btn-sm btn-primary">Enquire</a></div>
+        </div>
+      </div>
+      <div class="course-card fade-in-scale" data-tilt>
+        <div class="course-card-image" style="background:linear-gradient(135deg,#F59E0B,#D97706)"><span class="icon">🧪</span><span class="course-card-badge badge-popular">Popular</span></div>
+        <div class="course-card-body">
+          <h3>Class 11-12 Science</h3>
+          <p class="course-card-desc">Physics, Chemistry, Maths, Biology — board + competitive exam prep under one roof.</p>
+          <div class="course-card-meta"><span class="course-meta-item">📅 2 years</span><span class="course-meta-item">👥 25/batch</span><span class="course-meta-item">🔬 PCB/PCM</span></div>
+          <div class="course-card-footer"><div><span class="course-fee-label">Starting from</span><span class="course-fee">₹4,500/mo</span></div><a href="#contact" class="btn btn-sm btn-primary">Enquire</a></div>
+        </div>
+      </div>
+      <div class="course-card fade-in-scale" data-tilt>
+        <div class="course-card-image" style="background:linear-gradient(135deg,#8B5CF6,#6B21A8)"><span class="icon">⚛️</span><span class="course-card-badge badge-hot">Premium</span></div>
+        <div class="course-card-body">
+          <h3>JEE Main + Advanced</h3>
+          <p class="course-card-desc">Comprehensive 2-year program with IIT alumni faculty, test series, and doubt support.</p>
+          <div class="course-card-meta"><span class="course-meta-item">📅 2 years</span><span class="course-meta-item">👥 30/batch</span><span class="course-meta-item">🏆 IIT Faculty</span></div>
+          <div class="course-card-footer"><div><span class="course-fee-label">Starting from</span><span class="course-fee">₹6,000/mo</span></div><a href="#contact" class="btn btn-sm btn-primary">Enquire</a></div>
+        </div>
+      </div>
+      <div class="course-card fade-in-scale" data-tilt>
+        <div class="course-card-image" style="background:linear-gradient(135deg,#EF4444,#B91C1C)"><span class="icon">🧬</span><span class="course-card-badge badge-hot">Premium</span></div>
+        <div class="course-card-body">
+          <h3>NEET Preparation</h3>
+          <p class="course-card-desc">Doctor-led coaching with NCERT-focused approach, regular tests, and mentorship.</p>
+          <div class="course-card-meta"><span class="course-meta-item">📅 2 years</span><span class="course-meta-item">👥 30/batch</span><span class="course-meta-item">🏥 Doctor Faculty</span></div>
+          <div class="course-card-footer"><div><span class="course-fee-label">Starting from</span><span class="course-fee">₹6,000/mo</span></div><a href="#contact" class="btn btn-sm btn-primary">Enquire</a></div>
+        </div>
+      </div>
+      <div class="course-card fade-in-scale" data-tilt>
+        <div class="course-card-image" style="background:linear-gradient(135deg,#06B6D4,#0891B2)"><span class="icon">💻</span><span class="course-card-badge badge-new">New</span></div>
+        <div class="course-card-body">
+          <h3>Coding & Skills</h3>
+          <p class="course-card-desc">Python, web development, and logical thinking for Class 6-12 students.</p>
+          <div class="course-card-meta"><span class="course-meta-item">📅 3 months</span><span class="course-meta-item">👥 10/batch</span><span class="course-meta-item">🚀 Project-based</span></div>
+          <div class="course-card-footer"><div><span class="course-fee-label">Starting from</span><span class="course-fee">₹3,500/mo</span></div><a href="#contact" class="btn btn-sm btn-primary">Enquire</a></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FACULTY (Centerpiece — like AnimationMentor mentors) -->
+<section class="section" id="faculty" style="background:var(--bg2);">
+  <div class="container">
+    <div class="section-header fade-in">
+      <span class="badge badge-emerald">Meet Our Faculty</span>
+      <h2>The Heart & Soul of Achievers</h2>
+      <p>Our teachers are the heart of everything. IIT/NIT alumni, doctors, and experienced educators who genuinely care about every student's success. Hover over any card to learn more.</p>
+    </div>
+    <div class="faculty-grid">
+      <div class="flip-card fade-in-scale">
+        <div class="flip-card-inner">
+          <div class="flip-card-front"><div class="flip-card-photo">👨</div><div class="flip-card-front-info"><div class="flip-card-name">Dr. Rajesh Menon</div><div class="flip-card-subject">Physics</div><div class="flip-card-hint">↻ Hover to flip</div></div></div>
+          <div class="flip-card-back"><h4>Dr. Rajesh Menon</h4><div class="subject">Physics Faculty</div><p class="qual">Ph.D. Physics, IIT Madras. 18+ years of teaching experience. Specializes in Mechanics and Electrodynamics. Has mentored 200+ JEE toppers.</p><span class="exp">📅 18 years experience</span></div>
+        </div>
+      </div>
+      <div class="flip-card fade-in-scale">
+        <div class="flip-card-inner">
+          <div class="flip-card-front"><div class="flip-card-photo">👩</div><div class="flip-card-front-info"><div class="flip-card-name">Prof. Sumitha Rao</div><div class="flip-card-subject">Chemistry</div><div class="flip-card-hint">↻ Hover to flip</div></div></div>
+          <div class="flip-card-back"><h4>Prof. Sumitha Rao</h4><div class="subject">Chemistry Faculty</div><p class="qual">M.Sc. Chemistry, IISc Bangalore. 15+ years experience. Organic Chemistry specialist. Known for making complex reactions simple.</p><span class="exp">📅 15 years experience</span></div>
+        </div>
+      </div>
+      <div class="flip-card fade-in-scale">
+        <div class="flip-card-inner">
+          <div class="flip-card-front"><div class="flip-card-photo">👨</div><div class="flip-card-front-info"><div class="flip-card-name">Mr. Vikram Patil</div><div class="flip-card-subject">Mathematics</div><div class="flip-card-hint">↻ Hover to flip</div></div></div>
+          <div class="flip-card-back"><h4>Mr. Vikram Patil</h4><div class="subject">Mathematics Faculty</div><p class="qual">M.Sc. Maths, NIT Surathkal. 12+ years teaching JEE aspirants. Calculus and Coordinate Geometry expert. Students call him "The Problem Solver".</p><span class="exp">📅 12 years experience</span></div>
+        </div>
+      </div>
+      <div class="flip-card fade-in-scale">
+        <div class="flip-card-inner">
+          <div class="flip-card-front"><div class="flip-card-photo">👩</div><div class="flip-card-front-info"><div class="flip-card-name">Dr. Anjali Nair</div><div class="flip-card-subject">Biology</div><div class="flip-card-hint">↻ Hover to flip</div></div></div>
+          <div class="flip-card-back"><h4>Dr. Anjali Nair</h4><div class="subject">Biology Faculty</div><p class="qual">MBBS, KMC Manipal. 10+ years mentoring NEET aspirants. Human Physiology and Genetics specialist. Makes Biology feel like a story.</p><span class="exp">📅 10 years experience</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COURSE FINDER -->
+<section class="section" id="finder">
+  <div class="container">
+    <div class="section-header fade-in">
+      <span class="badge badge-purple">🤖 AI Course Finder</span>
+      <h2>Find the Perfect Course in 30 Seconds</h2>
+      <p>Answer 3 simple questions and we'll recommend the best course for your child — no guesswork needed.</p>
+    </div>
+    <div class="finder-section fade-in">
+      <div class="finder-content">
+        <div class="finder-step active" id="step1">
+          <div class="finder-progress"><div class="finder-dot active"></div><div class="finder-dot"></div><div class="finder-dot"></div></div>
+          <div class="finder-question">What class is the student in?</div>
+          <div class="finder-options">
+            <div class="finder-option" onclick="finderAnswer(1,'6-8')"><div class="icon">📘</div><div class="label">Class 6-8</div></div>
+            <div class="finder-option" onclick="finderAnswer(1,'9-10')"><div class="icon">📐</div><div class="label">Class 9-10</div></div>
+            <div class="finder-option" onclick="finderAnswer(1,'11-12')"><div class="icon">🧪</div><div class="label">Class 11-12</div></div>
+            <div class="finder-option" onclick="finderAnswer(1,'other')"><div class="icon">🎯</div><div class="label">Other / Not Sure</div></div>
+          </div>
+        </div>
+        <div class="finder-step" id="step2">
+          <div class="finder-progress"><div class="finder-dot done"></div><div class="finder-dot active"></div><div class="finder-dot"></div></div>
+          <div class="finder-question">What is the primary goal?</div>
+          <div class="finder-options">
+            <div class="finder-option" onclick="finderAnswer(2,'boards')"><div class="icon">📝</div><div class="label">Board Exam Excellence</div></div>
+            <div class="finder-option" onclick="finderAnswer(2,'jee')"><div class="icon">⚛️</div><div class="label">Crack JEE</div></div>
+            <div class="finder-option" onclick="finderAnswer(2,'neet')"><div class="icon">🧬</div><div class="label">Crack NEET</div></div>
+            <div class="finder-option" onclick="finderAnswer(2,'foundation')"><div class="icon">💡</div><div class="label">Build Foundation</div></div>
+          </div>
+        </div>
+        <div class="finder-step" id="step3">
+          <div class="finder-progress"><div class="finder-dot done"></div><div class="finder-dot done"></div><div class="finder-dot active"></div></div>
+          <div class="finder-question">Preferred mode of learning?</div>
+          <div class="finder-options">
+            <div class="finder-option" onclick="finderAnswer(3,'offline')"><div class="icon">🏫</div><div class="label">Classroom (Offline)</div></div>
+            <div class="finder-option" onclick="finderAnswer(3,'online')"><div class="icon">💻</div><div class="label">Online Classes</div></div>
+            <div class="finder-option" onclick="finderAnswer(3,'hybrid')"><div class="icon">🔄</div><div class="label">Hybrid (Both)</div></div>
+            <div class="finder-option" onclick="finderAnswer(3,'flexible')"><div class="icon">🎯</div><div class="label">Not Sure Yet</div></div>
+          </div>
+        </div>
+        <div class="finder-result" id="finderResult">
+          <div class="finder-progress" style="margin-bottom:1rem;"><div class="finder-dot done"></div><div class="finder-dot done"></div><div class="finder-dot done"></div></div>
+          <span class="badge badge-emerald" style="margin-bottom:1rem;">✓ Recommended for You</span>
+          <div class="course-match">
+            <h4 id="resultCourse">—</h4>
+            <p id="resultDesc" style="color:var(--text3);">—</p>
+            <div style="margin-top:1rem;"><span id="resultFee" style="font-family:var(--font-h);font-size:1.3rem;font-weight:700;color:var(--emerald-l);">—</span></div>
+          </div>
+          <div style="display:flex;gap:.75rem;justify-content:center;flex-wrap:wrap;">
+            <a href="#contact" class="btn btn-primary btn-lg">Register for Free Trial</a>
+            <a href="https://wa.me/919999999999?text=Hi%2C%20I%20used%20the%20course%20finder%20and%20want%20to%20enquire." target="_blank" class="btn btn-whatsapp btn-lg">WhatsApp Us</a>
+          </div>
+          <button onclick="resetFinder()" style="margin-top:1.5rem;background:none;border:none;color:var(--text4);font-size:.82rem;cursor:pointer;font-family:var(--font-h);">↺ Retake Quiz</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section class="section" id="why-us" style="background:var(--bg2);">
+  <div class="container">
+    <div class="section-header fade-in">
+      <span class="badge badge-emerald">Why Choose Us</span>
+      <h2>The Achievers Advantage</h2>
+      <p>We don't just teach — we transform how students learn, think, and perform.</p>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card fade-in"><div class="feature-icon">👨‍🏫</div><h3>Expert Faculty</h3><p>IIT/NIT alumni and experienced teachers with 10+ years of teaching. Not just qualified — genuinely passionate about student success.</p></div>
+      <div class="feature-card fade-in"><div class="feature-icon">👥</div><h3>Small Batch Sizes</h3><p>Maximum 15-30 students per batch. Every student gets individual attention and doubt-clearing support in every session.</p></div>
+      <div class="feature-card fade-in"><div class="feature-icon">📝</div><h3>Regular Tests</h3><p>Weekly tests, monthly mocks, and detailed performance analysis. Parents receive progress reports after every test.</p></div>
+      <div class="feature-card fade-in"><div class="feature-icon">📖</div><h3>Study Material</h3><p>Comprehensive in-house study material, practice sheets, and previous year question banks — included free with admission.</p></div>
+      <div class="feature-card fade-in"><div class="feature-icon">💡</div><h3>Concept-First Teaching</h3><p>We focus on understanding, not rote memorisation. Students learn the "why" behind every formula, not just the "how".</p></div>
+      <div class="feature-card fade-in"><div class="feature-icon">💬</div><h3>Parent Updates</h3><p>Weekly progress reports via WhatsApp. Attendance, test scores, and performance insights — full transparency.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- COMPARISON -->
+<section class="section">
+  <div class="container container-narrow">
+    <div class="section-header fade-in">
+      <span class="badge badge-amber">Fair Comparison</span>
+      <h2>Why Parents Choose Us Over Others</h2>
+      <p>See the difference for yourself. No false promises — just honest, measurable advantages.</p>
+    </div>
+    <div class="comparison-table-wrap fade-in">
+      <table class="comparison-table">
+        <thead><tr><th>Feature</th><th class="highlight">Achievers Academy</th><th class="normal">Typical Coaching</th></tr></thead>
+        <tbody>
+          <tr><td>Batch Size</td><td><span class="check">✓</span> 15-30 students</td><td><span class="cross">✕</span> 60-100+ students</td></tr>
+          <tr><td>Individual Attention</td><td><span class="check">✓</span> Every student gets focus</td><td><span class="cross">✕</span> Lost in the crowd</td></tr>
+          <tr><td>Faculty Quality</td><td><span class="check">✓</span> IIT/NIT/AIIMS alumni</td><td><span class="cross">✕</span> Generic teachers</td></tr>
+          <tr><td>Parent Communication</td><td><span class="check">✓</span> Weekly WhatsApp updates</td><td><span class="cross">✕</span> No updates</td></tr>
+          <tr><td>Study Material</td><td><span class="check">✓</span> Included free</td><td><span class="cross">✕</span> Extra charges</td></tr>
+          <tr><td>Free Trial Class</td><td><span class="check">✓</span> Yes, no commitment</td><td><span class="cross">✕</span> Pay first</td></tr>
+          <tr><td>Fee Transparency</td><td><span class="check">✓</span> Clear pricing on website</td><td><span class="cross">✕</span> Hidden charges</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- SCHEDULE -->
+<section class="section" id="schedule" style="background:var(--bg2);">
+  <div class="container">
+    <div class="section-header fade-in">
+      <span class="badge badge-blue">📅 Batch Schedule</span>
+      <h2>Flexible Batch Timings</h2>
+      <p>Choose a batch that fits your child's school schedule.</p>
+    </div>
+    <div class="schedule-tabs fade-in">
+      <button class="schedule-tab active" onclick="switchSchedule('foundation',this)">Class 6-8</button>
+      <button class="schedule-tab" onclick="switchSchedule('boards',this)">Class 9-10</button>
+      <button class="schedule-tab" onclick="switchSchedule('pu',this)">Class 11-12</button>
+      <button class="schedule-tab" onclick="switchSchedule('jee',this)">JEE</button>
+      <button class="schedule-tab" onclick="switchSchedule('neet',this)">NEET</button>
+    </div>
+    <div class="schedule-content active" id="sched-foundation">
+      <div class="schedule-grid">
+        <div class="schedule-item"><div><div class="schedule-day">Mon, Wed, Fri</div><div class="schedule-time">4:00 PM – 5:30 PM</div></div><span class="schedule-mode mode-offline">Offline</span></div>
+        <div class="schedule-item"><div><div class="schedule-day">Tue, Thu, Sat</div><div class="schedule-time">5:00 PM – 6:30 PM</div></div><span class="schedule-mode mode-online">Online</span></div>
+        <div class="schedule-item"><div><div class="schedule-day">Saturday</div><div class="schedule-time">9:00 AM – 11:00 AM</div></div><span class="schedule-mode mode-hybrid">Hybrid</span></div>
+        <div class="schedule-item"><div><div class="schedule-day">Sunday</div><div class="schedule-time">10:00 AM – 12:00 PM</div></div><span class="schedule-mode mode-offline">Offline</span></div>
+      </div>
+    </div>
+    <div class="schedule-content" id="sched-boards">
+      <div class="schedule-grid">
+        <div class="schedule-item"><div><div class="schedule-day">Mon-Fri</div><div class="schedule-time">4:30 PM – 6:00 PM</div></div><span class="schedule-mode mode-offline">Offline</span></div>
+        <div class="schedule-item"><div><div class="schedule-day">Mon-Fri</div><div class="schedule-time">6:30 PM – 8:00 PM</div></div><span class="schedule-mode mode-online">Online</span></div>
+        <div class="schedule-item"><div><div class="schedule-day">Saturday</div><div class="schedule-time">9:00 AM – 12:00 PM</div></div><span class="schedule-mode mode-hybrid">Hybrid</span></div>
+        <div class="schedule-item"><div><div class="schedule-day">Sunday</div><div class="schedule-time">10:00 AM – 1:00 PM</div></div><span class="schedule-mode mode-offline">Offline</span></div>
+      </div>
+    </div>
+    <div class="schedule-content" id="sched-pu">
+      <div class="schedule-grid">
+        <div class="schedule-item"><div><div class="schedule-day">Mon-Sat</div><div class="schedule-time">7:00 AM – 9:00 AM</div></div><span class="schedule-mode mode-offline">Offline</span></div>
+        <div class="schedule-item"><div><div class="schedule-day">Mon-Sat</div><div class="schedule-time">4:00 PM – 6:00 PM</div></div><span class="schedule-mode mode-hybrid">Hybrid</span></div>
+        <div class="schedule-item"><div><div class="schedule-day">Mon-Sat</div><div class="schedule-time">6:30 PM – 8:30 PM</div></div><span class="schedule-mode mode-online">Online</span></div>
+        <div class="schedule-item"><div><div class="schedule-day">Sunday</div><div class="schedule-time">9:00 AM – 12:00 PM</div></div><span class="schedule-mode mode-offline">Offline</span></div>
+      </div>
+    </div>
+    <div class="schedule-content" id="sched-jee">
+      <div class="schedule-grid">
+        <div class="schedule-item"><div><div class="schedule-day">Mon-Sat</div><div class="schedule-time">7:00 AM – 9:00 AM</div></div><span class="schedule-mode mode-offline">Offline</span></div>
+        <div class="schedule-item"><div><div class="schedule-day">Mon-Sat</div><div class="schedule-time">4:30 PM – 6:30 PM</div></div><span class="schedule-mode mode-hybrid">Hybrid</span></div>
+        <div class="schedule-item"><div><div class="schedule-day">Mon-Sat</div><div class="schedule-time">7:00 PM – 9:00 PM</div></div><span class="schedule-mode mode-online">Online</span></div>
+        <div class="schedule-item"><div><div class="schedule-day">Sunday</div><div class="schedule-time">9:00 AM – 1:00 PM</div></div><span class="schedule-mode mode-offline">Offline</span></div>
+      </div>
+    </div>
+    <div class="schedule-content" id="sched-neet">
+      <div class="schedule-grid">
+        <div class="schedule-item"><div><div class="schedule-day">Mon-Sat</div><div class="schedule-time">7:00 AM – 9:00 AM</div></div><span class="schedule-mode mode-offline">Offline</span></div>
+        <div class="schedule-item"><div><div class="schedule-day">Mon-Sat</div><div class="schedule-time">4:00 PM – 6:00 PM</div></div><span class="schedule-mode mode-hybrid">Hybrid</span></div>
+        <div class="schedule-item"><div><div class="schedule-day">Mon-Sat</div><div class="schedule-time">6:30 PM – 8:30 PM</div></div><span class="schedule-mode mode-online">Online</span></div>
+        <div class="schedule-item"><div><div class="schedule-day">Sunday</div><div class="schedule-time">9:00 AM – 1:00 PM</div></div><span class="schedule-mode mode-offline">Offline</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEE CALCULATOR -->
+<section class="section" id="calculator">
+  <div class="container">
+    <div class="section-header fade-in">
+      <span class="badge badge-amber">💰 Fee Calculator</span>
+      <h2>Instant Fee Estimate</h2>
+      <p>Select your child's class and subjects to get an instant monthly fee estimate. No hidden charges.</p>
+    </div>
+    <div class="calculator-section fade-in">
+      <div class="calc-input-group">
+        <label>Select Class</label>
+        <select id="calc-class" onchange="calculateFee()">
+          <option value="">— Select Class —</option>
+          <option value="6" data-fee="2000">Class 6</option>
+          <option value="7" data-fee="2000">Class 7</option>
+          <option value="8" data-fee="2000">Class 8</option>
+          <option value="9" data-fee="3000">Class 9</option>
+          <option value="10" data-fee="3000">Class 10</option>
+          <option value="11" data-fee="4500">Class 11</option>
+          <option value="12" data-fee="4500">Class 12</option>
+          <option value="jee" data-fee="6000">JEE</option>
+          <option value="neet" data-fee="6000">NEET</option>
+        </select>
+      </div>
+      <div class="calc-input-group">
+        <label>Select Subjects (click to toggle)</label>
+        <div class="calc-subjects" id="calc-subjects">
+          <div class="calc-subject-chip" onclick="toggleSubject(this)">Physics</div>
+          <div class="calc-subject-chip" onclick="toggleSubject(this)">Chemistry</div>
+          <div class="calc-subject-chip" onclick="toggleSubject(this)">Maths</div>
+          <div class="calc-subject-chip" onclick="toggleSubject(this)">Biology</div>
+          <div class="calc-subject-chip" onclick="toggleSubject(this)">English</div>
+          <div class="calc-subject-chip" onclick="toggleSubject(this)">Social Science</div>
+        </div>
+      </div>
+      <div class="calc-result">
+        <div class="calc-result-amount" id="calcAmount">₹0</div>
+        <div class="calc-result-label">Estimated Monthly Fee</div>
+        <div class="calc-result-note">* Actual fee may vary based on batch timing, mode, and available discounts.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RESULTS / STUDENT SHOWCASE -->
+<section class="section" id="results" style="background:var(--bg2);">
+  <div class="container">
+    <div class="section-header fade-in">
+      <span class="badge badge-amber">🏆 Student Showcase</span>
+      <h2>Results That Speak for Themselves</h2>
+      <p>Real students, real achievements. These are the stories that make us proud every year.</p>
+    </div>
+    <div class="results-grid">
+      <div class="topper-card fade-in-scale"><div class="topper-rank-badge badge-hot">🥇 Top Rank</div><div class="topper-photo">👨</div><div class="topper-info"><div class="topper-name">Arjun Sharma</div><div class="topper-exam">JEE Advanced 2025</div><div class="topper-rank">AIR 247</div><div class="topper-rank-label">All India Rank</div></div></div>
+      <div class="topper-card fade-in-scale"><div class="topper-rank-badge badge-emerald">🌟 Star</div><div class="topper-photo">👩</div><div class="topper-info"><div class="topper-name">Priya Reddy</div><div class="topper-exam">NEET 2025</div><div class="topper-rank">AIR 891</div><div class="topper-rank-label">All India Rank</div></div></div>
+      <div class="topper-card fade-in-scale"><div class="topper-rank-badge badge-blue">📚 Board</div><div class="topper-photo">👨</div><div class="topper-info"><div class="topper-name">Rohan Gupta</div><div class="topper-exam">CBSE Class 12</div><div class="topper-rank">98.4%</div><div class="topper-rank-label">Board Score</div></div></div>
+      <div class="topper-card fade-in-scale"><div class="topper-rank-badge badge-blue">📚 Board</div><div class="topper-photo">👩</div><div class="topper-info"><div class="topper-name">Ananya Iyer</div><div class="topper-exam">CBSE Class 10</div><div class="topper-rank">97.8%</div><div class="topper-rank-label">Board Score</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- TIMELINE -->
+<section class="section" id="timeline">
+  <div class="container">
+    <div class="section-header fade-in">
+      <span class="badge badge-emerald">Our Journey</span>
+      <h2>15 Years of Excellence</h2>
+      <p>From a single classroom to Bangalore's most trusted tuition centre.</p>
+    </div>
+    <div class="timeline">
+      <div class="timeline-item fade-in-left"><div class="timeline-dot"></div><div class="timeline-card"><div class="timeline-year">2011</div><div class="timeline-title">The Beginning</div><div class="timeline-desc">Started with 12 students in a single classroom in Jayanagar.</div></div></div>
+      <div class="timeline-item fade-in-right"><div class="timeline-dot"></div><div class="timeline-card"><div class="timeline-year">2014</div><div class="timeline-title">First JEE Selection</div><div class="timeline-desc">First student got selected for IIT. Batches grew from 12 to 50.</div></div></div>
+      <div class="timeline-item fade-in-left"><div class="timeline-dot"></div><div class="timeline-card"><div class="timeline-year">2017</div><div class="timeline-title">NEET Division Launched</div><div class="timeline-desc">Added biology faculty. First batch produced 8 medical admissions.</div></div></div>
+      <div class="timeline-item fade-in-right"><div class="timeline-dot"></div><div class="timeline-card"><div class="timeline-year">2020</div><div class="timeline-title">Went Digital</div><div class="timeline-desc">Launched online classes during lockdown. Students from 5 cities joined.</div></div></div>
+      <div class="timeline-item fade-in-left"><div class="timeline-dot"></div><div class="timeline-card"><div class="timeline-year">2023</div><div class="timeline-title">150+ Toppers Milestone</div><div class="timeline-desc">Crossed 150 toppers across JEE, NEET, and board exams.</div></div></div>
+      <div class="timeline-item fade-in-right"><div class="timeline-dot"></div><div class="timeline-card"><div class="timeline-year">2026</div><div class="timeline-title">2,500+ Students Strong</div><div class="timeline-desc">25+ expert faculty. And we're just getting started.</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="section" id="testimonials" style="background:var(--bg2);">
+  <div class="container">
+    <div class="section-header fade-in">
+      <span class="badge badge-emerald">Testimonials</span>
+      <h2>What Parents & Students Say</h2>
+    </div>
+    <div class="testimonial-toggle fade-in">
+      <button class="testimonial-toggle-btn active" onclick="switchTestimonials('parent',this)">👨‍👩‍👧 Parent Reviews</button>
+      <button class="testimonial-toggle-btn" onclick="switchTestimonials('student',this)">🎓 Student Reviews</button>
+    </div>
+    <div class="testimonials-grid" id="parentReviews">
+      <div class="testimonial-card fade-in"><div class="testimonial-stars">★★★★★</div><p class="testimonial-quote">"My son went from 62% to 89% in one year. The teachers actually care about each student. Weekly updates kept me informed."</p><div class="testimonial-author"><div class="testimonial-avatar">SK</div><div><div class="testimonial-name">Suresh Kumar</div><div class="testimonial-role">Parent, Class 10</div></div></div></div>
+      <div class="testimonial-card fade-in"><div class="testimonial-stars">★★★★★</div><p class="testimonial-quote">"As a working parent, I love the transparency. Weekly WhatsApp updates about attendance and scores. My daughter's confidence has grown immensely."</p><div class="testimonial-author"><div class="testimonial-avatar">LR</div><div><div class="testimonial-name">Lakshmi Rao</div><div class="testimonial-role">Parent, Class 12</div></div></div></div>
+      <div class="testimonial-card fade-in"><div class="testimonial-stars">★★★★★</div><p class="testimonial-quote">"Small batch size was the game-changer. My daughter was shy to ask doubts in her old coaching. Here, she asks freely."</p><div class="testimonial-author"><div class="testimonial-avatar">MP</div><div><div class="testimonial-name">Meena Patel</div><div class="testimonial-role">Parent, Class 9</div></div></div></div>
+    </div>
+    <div class="testimonials-grid" id="studentReviews" style="display:none;">
+      <div class="testimonial-card fade-in"><div class="testimonial-stars">★★★★★</div><p class="testimonial-quote">"The small batch size made all the difference. My doubts were cleared instantly. The test series prepared me perfectly for JEE."</p><div class="testimonial-author"><div class="testimonial-avatar">AS</div><div><div class="testimonial-name">Arjun Sharma</div><div class="testimonial-role">JEE 2025, AIR 247</div></div></div></div>
+      <div class="testimonial-card fade-in"><div class="testimonial-stars">★★★★★</div><p class="testimonial-quote">"The faculty here actually teach, not just dictate notes. I finally understood Physics. The mock exams felt exactly like real NEET."</p><div class="testimonial-author"><div class="testimonial-avatar">PR</div><div><div class="testimonial-name">Priya Reddy</div><div class="testimonial-role">NEET 2025, AIR 891</div></div></div></div>
+      <div class="testimonial-card fade-in"><div class="testimonial-stars">★★★★★</div><p class="testimonial-quote">"I used to hate Maths. But the way sir teaches — with real-world examples and patience — I scored 97 in boards. I enjoy studying now."</p><div class="testimonial-author"><div class="testimonial-avatar">AI</div><div><div class="testimonial-name">Ananya Iyer</div><div class="testimonial-role">Class 10, 97.8%</div></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="section">
+  <div class="container">
+    <div class="section-header fade-in">
+      <span class="badge badge-emerald">Our Campus</span>
+      <h2>Inside Our Classrooms</h2>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-item fade-in"><div class="gallery-item-placeholder">🏫</div></div>
+      <div class="gallery-item fade-in"><div class="gallery-item-placeholder">📚</div></div>
+      <div class="gallery-item fade-in"><div class="gallery-item-placeholder">✏️</div></div>
+      <div class="gallery-item fade-in"><div class="gallery-item-placeholder">🔬</div></div>
+      <div class="gallery-item fade-in"><div class="gallery-item-placeholder">💻</div></div>
+      <div class="gallery-item fade-in"><div class="gallery-item-placeholder">🎯</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section" id="faq" style="background:var(--bg2);">
+  <div class="container container-narrow">
+    <div class="section-header fade-in">
+      <span class="badge badge-emerald">FAQ</span>
+      <h2>Questions Parents Ask Us</h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item"><div class="faq-question">What are the batch timings?<span class="faq-icon">+</span></div><div class="faq-answer"><p>Batches run from 4 PM to 8 PM on weekdays and 9 AM to 2 PM on weekends. Check the schedule section above.</p></div></div>
+      <div class="faq-item"><div class="faq-question">Do you offer a free trial class?<span class="faq-icon">+</span></div><div class="faq-answer"><p>Yes! Every new student gets one free trial class. No commitment, no payment required.</p></div></div>
+      <div class="faq-item"><div class="faq-question">What is the fee structure?<span class="faq-icon">+</span></div><div class="faq-answer"><p>Fees start from ₹2,000/month. Use our Fee Calculator above for an instant estimate.</p></div></div>
+      <div class="faq-item"><div class="faq-question">How will I track my child's progress?<span class="faq-icon">+</span></div><div class="faq-answer"><p>Parents receive weekly WhatsApp updates with attendance, test scores, and performance insights.</p></div></div>
+      <div class="faq-item"><div class="faq-question">Do you provide study material?<span class="faq-icon">+</span></div><div class="faq-answer"><p>Yes, comprehensive study material is included free with admission.</p></div></div>
+      <div class="faq-item"><div class="faq-question">Do you offer online classes?<span class="faq-icon">+</span></div><div class="faq-answer"><p>Yes! We offer offline, online, and hybrid modes. Choose what works best for your child.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="section" id="contact">
+  <div class="container">
+    <div class="section-header fade-in">
+      <span class="badge badge-emerald">Get in Touch</span>
+      <h2>Register for Free Trial Class</h2>
+      <p>Fill the form below and we'll contact you within 24 hours.</p>
+    </div>
+    <div class="contact-grid">
+      <div>
+        <form id="contact-form">
+          <div class="contact-form-group"><label>Student / Parent Name *</label><input type="text" name="name" placeholder="Enter your full name" required></div>
+          <div class="contact-form-group"><label>Phone Number *</label><input type="tel" name="phone" placeholder="10-digit mobile number" pattern="[0-9]{10}" maxlength="10" required></div>
+          <div class="contact-form-group"><label>Course Interested In</label><select name="course"><option value="">Select a course</option><option value="class-6-8">Class 6-8 Foundation</option><option value="class-9-10">Class 9-10 Coaching</option><option value="class-11-12">Class 11-12 Science</option><option value="jee">JEE Main + Advanced</option><option value="neet">NEET Preparation</option><option value="coding">Coding & Skills</option><option value="other">Other / Not Sure</option></select></div>
+          <div class="contact-form-group"><label>Message (optional)</label><textarea name="message" placeholder="Tell us about your child's class, subjects, or any questions..."></textarea></div>
+          <button type="submit" class="btn btn-primary btn-lg btn-block">Register for Free Trial Class</button>
+        </form>
+      </div>
+      <div>
+        <div class="contact-info-card">
+          <h3 style="color:var(--text);margin-bottom:1.5rem;">Contact Information</h3>
+          <div class="contact-info-item"><div class="contact-info-icon">📞</div><div><div class="contact-info-label">Call Us</div><div class="contact-info-value">+91 99999 99999</div></div></div>
+          <div class="contact-info-item"><div class="contact-info-icon">💬</div><div><div class="contact-info-label">WhatsApp</div><div class="contact-info-value">+91 99999 99999</div></div></div>
+          <div class="contact-info-item"><div class="contact-info-icon">✉️</div><div><div class="contact-info-label">Email</div><div class="contact-info-value">info@achieversacademy.in</div></div></div>
+          <div class="contact-info-item"><div class="contact-info-icon">📍</div><div><div class="contact-info-label">Address</div><div class="contact-info-value">4th Block, Jayanagar<br>Bangalore, Karnataka 560011</div></div></div>
+          <div class="contact-info-item"><div class="contact-info-icon">🕐</div><div><div class="contact-info-label">Working Hours</div><div class="contact-info-value">Mon-Sat: 9 AM - 8 PM<br>Sunday: Closed</div></div></div>
+        </div>
+        <div style="margin-top:1rem;display:flex;gap:.75rem;">
+          <a href="tel:+919999999999" class="btn btn-outline btn-block">📞 Call Now</a>
+          <a href="https://wa.me/919999999999?text=Hi%2C%20I%20want%20to%20enquire%20about%20your%20courses." target="_blank" class="btn btn-whatsapp btn-block">💬 WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MAP -->
+<section class="section-sm">
+  <div class="container">
+    <div class="map-container">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3888.8825!2d77.5946!3d12.9279!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bae15b3fffffffff%3A0x0!2sJayanagar%2C%20Bengaluru!5e0!3m2!1sen!2sin!4v1700000000000" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="section-sm">
+  <div class="container">
+    <div class="cta-banner fade-in">
+      <div class="cta-banner-content">
+        <span class="badge badge-red">🔥 Limited Seats — Admissions Closing Soon</span>
+        <h2 style="margin-top:1rem;">Ready to Transform Your Child's Future?</h2>
+        <p>Book a free trial class today. No commitment, no pressure. Experience the Achievers difference firsthand.</p>
+        <div class="hero-cta-group" style="justify-content:center;">
+          <a href="#contact" class="btn btn-primary btn-lg">Register for Free Trial Class</a>
+          <a href="https://wa.me/919999999999?text=Hi%2C%20I%20want%20to%20know%20about%20the%20free%20trial%20class." target="_blank" class="btn btn-whatsapp btn-lg">WhatsApp Us</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="nav-logo"><div class="nav-logo-icon">A</div>Achievers <span>Academy</span></a>
+        <p>Premium tuition centre in Bangalore. Expert coaching for Class 6-12, JEE, and NEET. Small batches, proven results, personalised attention.</p>
+        <div class="footer-social"><a href="#">📷</a><a href="#">▶️</a><a href="#">f</a><a href="#">in</a></div>
+      </div>
+      <div class="footer-col"><h4>Quick Links</h4><div class="footer-links"><a href="#home">Home</a><a href="#courses">Courses</a><a href="#finder">Course Finder</a><a href="#results">Results</a><a href="#faculty">Faculty</a><a href="#contact">Contact</a></div></div>
+      <div class="footer-col"><h4>Courses</h4><div class="footer-links"><a href="#courses">Class 6-8 Foundation</a><a href="#courses">Class 9-10 Boards</a><a href="#courses">Class 11-12 Science</a><a href="#courses">JEE Coaching</a><a href="#courses">NEET Coaching</a></div></div>
+      <div class="footer-col"><h4>Contact</h4><div class="footer-links"><a href="tel:+919999999999">📞 +91 99999 99999</a><a href="mailto:info@achieversacademy.in">✉️ info@achieversacademy.in</a><a href="#">📍 Jayanagar, Bangalore</a></div></div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Achievers Academy. All rights reserved.</p>
+      <div class="footer-bottom-links"><a href="#">Privacy Policy</a><a href="#">Terms</a><a href="#">Refund Policy</a></div>
+    </div>
+  </div>
+</footer>
+
+<a href="https://wa.me/919999999999?text=Hi%2C%20I%20want%20to%20know%20more%20about%20your%20courses." target="_blank" class="whatsapp-float">💬</a>
+<button class="back-to-top" id="backToTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+<script src="script.js"></script>
+
+</body>
+</html>
